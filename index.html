@@ -204,6 +204,9 @@
   }
   .card.with-shot:hover .shot { transform: scale(1.03); }
   .card .go { font-size: .88rem; font-weight: 500; color: var(--accent); }
+  .card .links { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+  .card a.go { text-decoration: none; }
+  .card a.go:hover { text-decoration: underline; }
   .more { text-align: center; margin-top: 30px; }
 
   /* habilidades */
@@ -340,14 +343,17 @@
       <div class="eyebrow reveal">Projetos</div>
       <h2 class="reveal">Coisas que eu construí</h2>
       <div class="grid">
-        <a class="card featured with-shot reveal" style="--c:var(--sky)" href="https://github.com/marianamacedoo/pipeline-indicadores-br" target="_blank" rel="noopener">
+        <div class="card featured with-shot reveal" style="--c:var(--sky)">
           <span class="emoji">📈</span>
           <h3>Pipeline de indicadores econômicos do Brasil</h3>
-          <p>Pipeline que busca todo dia cinco indicadores na API do Banco Central (dólar, Selic, IPCA, IGP-M e desemprego), organiza os dados em camadas num data warehouse PostgreSQL e entrega um dashboard pronto no Superset. Carga incremental e idempotente, e tudo sobe com um único docker compose up.</p>
-          <div class="tags"><span class="tag">Airflow</span><span class="tag">PostgreSQL</span><span class="tag">SQL</span><span class="tag">Superset</span><span class="tag">Docker</span></div>
-          <span class="go">Ver no GitHub →</span>
+          <p>Pipeline que busca todo dia cinco indicadores na API do Banco Central (dólar, Selic, IPCA, IGP-M e desemprego), organiza os dados em camadas num data warehouse PostgreSQL e entrega um dashboard pronto no Superset. Carga incremental e idempotente, e tudo sobe com um único docker compose up. Também montei um painel dos indicadores no Tableau, com dados de 2017 a 2026.</p>
+          <div class="tags"><span class="tag">Airflow</span><span class="tag">PostgreSQL</span><span class="tag">SQL</span><span class="tag">Superset</span><span class="tag">Tableau</span><span class="tag">Docker</span></div>
+          <div class="links">
+            <a class="go" href="https://github.com/marianamacedoo/pipeline-indicadores-br" target="_blank" rel="noopener">Ver no GitHub →</a>
+            <a class="go" href="https://public.tableau.com/app/profile/mariana.macedo.santos/viz/IndicadoresEconmicosdoBrasil2017-2026/Painel1" target="_blank" rel="noopener">Ver painel no Tableau →</a>
+          </div>
           <img class="shot" src="img/pipeline-dashboard.png" alt="Dashboard do Superset com dólar, Selic, IPCA e desemprego" loading="lazy">
-        </a>
+        </div>
         <a class="card featured reveal" style="--c:var(--butter)" href="https://github.com/marianamacedoo/TCC1" target="_blank" rel="noopener">
           <span class="emoji">🎓</span>
           <h3>TCC 1 · Classificação automática de mensagens de erro em programação</h3>
@@ -396,7 +402,7 @@
         <div class="skill reveal" style="--c:var(--lilac)"><h3>📈 Análise de dados</h3><div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">R</span><span class="chip">Estatística</span><span class="chip">ETL</span></div></div>
         <div class="skill reveal" style="--c:var(--mint)"><h3>🧠 Machine Learning</h3><div class="chips"><span class="chip">scikit-learn</span><span class="chip">PyTorch</span><span class="chip">NLP</span><span class="chip">TF-IDF</span></div></div>
         <div class="skill reveal" style="--c:var(--sky)"><h3>🗄️ Dados & SQL</h3><div class="chips"><span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">Modelagem relacional</span><span class="chip">Airflow</span><span class="chip">Apache Doris</span></div></div>
-        <div class="skill reveal" style="--c:var(--peach)"><h3>📊 Visualização & BI</h3><div class="chips"><span class="chip">Excel</span><span class="chip">Power BI</span><span class="chip">Superset</span><span class="chip">Matplotlib</span><span class="chip">Jupyter</span></div></div>
+        <div class="skill reveal" style="--c:var(--peach)"><h3>📊 Visualização & BI</h3><div class="chips"><span class="chip">Excel</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Superset</span><span class="chip">Matplotlib</span><span class="chip">Jupyter</span></div></div>
         <div class="skill reveal" style="--c:var(--rose)"><h3>⚙️ Engenharia</h3><div class="chips"><span class="chip">Git/GitHub</span><span class="chip">Docker</span><span class="chip">Flask</span><span class="chip">REST APIs</span><span class="chip">Node.js</span></div></div>
         <div class="skill reveal" style="--c:var(--butter)"><h3>💬 Linguagens</h3><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">R</span><span class="chip">C/C++</span><span class="chip">Java</span><span class="chip">JavaScript</span></div></div>
       </div>
@@ -461,8 +467,8 @@
     "Instituto Federal do Norte de Minas Gerais (IFNMG)": "Federal Institute of Northern Minas Gerais (IFNMG)",
     "Coisas que eu construí": "Things I've built",
     "Pipeline de indicadores econômicos do Brasil": "Brazilian economic indicators pipeline",
-    "Pipeline que busca todo dia cinco indicadores na API do Banco Central (dólar, Selic, IPCA, IGP-M e desemprego), organiza os dados em camadas num data warehouse PostgreSQL e entrega um dashboard pronto no Superset. Carga incremental e idempotente, e tudo sobe com um único docker compose up.":
-      "Pipeline that fetches five indicators from the Central Bank of Brazil API every day (USD/BRL, Selic rate, IPCA and IGP-M inflation, unemployment), organizes the data in layers in a PostgreSQL data warehouse and delivers a ready-made Superset dashboard. Incremental, idempotent loads, and everything starts with a single docker compose up.",
+    "Pipeline que busca todo dia cinco indicadores na API do Banco Central (dólar, Selic, IPCA, IGP-M e desemprego), organiza os dados em camadas num data warehouse PostgreSQL e entrega um dashboard pronto no Superset. Carga incremental e idempotente, e tudo sobe com um único docker compose up. Também montei um painel dos indicadores no Tableau, com dados de 2017 a 2026.":
+      "Pipeline that fetches five indicators from the Central Bank of Brazil API every day (USD/BRL, Selic rate, IPCA and IGP-M inflation, unemployment), organizes the data in layers in a PostgreSQL data warehouse and delivers a ready-made Superset dashboard. Incremental, idempotent loads, and everything starts with a single docker compose up. I also built a Tableau dashboard of the indicators, with data from 2017 to 2026.",
     "TCC 1 · Classificação automática de mensagens de erro em programação": "Thesis I · Automatic classification of programming error messages",
     "Primeira etapa do meu TCC. Classifica erros de compilação em C pelo tópico de programação ligado ao erro, como base para um sistema de recomendação educacional. Chegou a 94% de acurácia usando só a mensagem de erro.":
       "First stage of my undergraduate thesis. It classifies C compilation errors by the programming topic behind them, as a basis for an educational recommender system. Reached 94% accuracy using only the error message.",
@@ -478,7 +484,7 @@
     "Inteligência Artificial": "Artificial Intelligence",
     "Implementações e exercícios da disciplina de Inteligência Artificial em Python.": "Implementations and exercises from the Artificial Intelligence course, in Python.",
     "IA": "AI",
-    "Ver no GitHub →": "View on GitHub →", "Ver todos os repositórios": "See all repositories",
+    "Ver no GitHub →": "View on GitHub →", "Ver painel no Tableau →": "View Tableau dashboard →", "Ver todos os repositórios": "See all repositories",
     "Minha caixa de ferramentas": "My toolbox",
     "📈 Análise de dados": "📈 Data analysis", "🗄️ Dados &amp; SQL": "🗄️ Data &amp; SQL",
     "📊 Visualização &amp; BI": "📊 Visualization &amp; BI", "⚙️ Engenharia": "⚙️ Engineering", "💬 Linguagens": "💬 Languages",
